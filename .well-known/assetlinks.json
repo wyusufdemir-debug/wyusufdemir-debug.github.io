@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tr.nurtakip.app",
+      "sha256_cert_fingerprints": [
+        "A9:03:34:F4:CB:0B:82:C6:38:B9:8E:60:56:5A:41:B8:4E:0B:CC:7D:E6:12:BA:12:10:FB:FD:38:79:06:99:7E",
+        "CC:B6:C2:63:B5:65:ED:5F:02:CB:04:CB:A3:D5:E5:15:DE:EC:61:BC:B3:8A:AA:0F:8E:04:39:FF:78:F6:42:16"
+      ]
+    }
+  }
+]
